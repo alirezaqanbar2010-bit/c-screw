@@ -1,0 +1,84 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORT — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORT MUST NEVER BE DELETED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss';
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+@theme {
+  --font-sans: 'Noto Sans', system-ui, sans-serif;
+
+  /* Window chrome: header, bottom bar */
+  --color-chrome: #171d25;
+  --color-chrome-line: #2f3641;
+  --color-chrome-raised: #262d36;
+  --color-chrome-hover: #303a48;
+
+  /* Dropdown menus */
+  --color-menu: #3d4450;
+  --color-menu-line: #6b727e;
+  --color-menu-hover: #dcdedf;
+  --color-menu-ink: #171d25;
+
+  /* Page, panel and field surfaces */
+  --color-page: #1b2838;
+  --color-panel: #24282f;
+  --color-panel-raised: #32363f;
+  --color-panel-hover: #3e4e69;
+  --color-field: #1a1d23;
+
+  /* Text, brightest to quietest */
+  --color-bright: #ffffff;
+  --color-body: #dcdedf;
+  --color-muted: #9aa2ad;
+
+  /* Screw blue, plus friend and game states */
+  --color-accent: #1a9fff;
+  --color-accent-strong: #0a6fc2;
+  --color-link: #59b8ff;
+  --color-online: #57cbde;
+  --color-ingame: #a3cf4a;
+  --color-offline: #9a9b9e;
+  --color-danger: #e0564a;
+  --color-cover-blank: #123c63;
+
+  /* Play button and discounts, and the community pages' teal */
+  --color-play: #437a18;
+  --color-play-hover: #4c8a1c;
+  --color-discount: #a4d007;
+  --color-discount-ink: #1b2a02;
+  --color-social: #1c4660;
+  --color-social-bar: #005d80;
+  --color-social-raised: #1f7396;
+
+  --shadow-menu: 0 6px 16px rgb(0 0 0 / 0.5);
+  --shadow-window: 0 12px 40px rgb(0 0 0 / 0.65);
+
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@layer base {
+  body {
+    background: var(--color-chrome);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 1px;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-menu) transparent;
+  }
+}
